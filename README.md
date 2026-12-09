@@ -137,7 +137,7 @@ The design was compiled and simulated using Synopsys VCS, and the functionality 
 
 ### Output
 
-<img width="1600" height="900" alt="EXP 3 OUTPUT" src="https://github.com/user-attachments/assets/b8ba7a58-18ce-4d87-84f0-f15f3e28de3b" />
+<img width="1920" height="1080" alt="Screenshot (76)" src="https://github.com/user-attachments/assets/c089fe2f-d6e7-4ea7-acb1-7de267a7e83f" />
 
 
 ### Result
